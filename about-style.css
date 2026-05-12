@@ -1,7 +1,7 @@
 
 .about-hero {
     position: relative;
-    background: url('images/about-hero.png') center/cover no-repeat;
+    background: url('./images/about-hero.png') center/cover no-repeat;
     min-height: 60vh;
     display: flex;
     align-items: center;
